@@ -1,0 +1,37 @@
+{
+  "business": "Glenda's Bakery",
+  "vertical": "bakery",
+  "category": "Bakery / panaderia",
+  "city": "Las Vegas NV",
+  "slug": "glenda-s-bakery",
+  "art_direction": "Cocoa + raspberry frosting on blush paper; warm bakery editorial",
+  "theme_key": "cocoa-raspberry",
+  "layout_variant": 0,
+  "colors": {
+    "ink": "#2C1810",
+    "paper": "#FFF5F7",
+    "accent": "#C73E6A",
+    "secondary": "#F5C842"
+  },
+  "assumptions": [
+    "Hours are placeholders \u2014 owner confirms real schedule",
+    "Prices/menus are placeholders for layout",
+    "Gallery slots need real photos",
+    "Map uses Google Maps directions link"
+  ],
+  "placeholders_for_client": [
+    "Confirmed business hours",
+    "Real prices / menu items",
+    "Photos for gallery slots",
+    "Optional: social links"
+  ],
+  "contact": {
+    "phone": "(702) 844-8835",
+    "address": "5861 W Craig Rd Ste 103, Las Vegas NV 89130",
+    "email": "Funez.glenda@yahoo.com"
+  },
+  "deploy": {
+    "primary": "replit-static",
+    "also_compatible": "github-pages"
+  }
+}
